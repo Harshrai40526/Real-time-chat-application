@@ -1,3 +1,14 @@
+A real-time chat application built using Node.js, Express, and Socket.io that allows users to communicate instantly over the internet. The application supports live messaging with fast and smooth updates without page refresh.
+
+🚀 Features
+⚡ Real-time messaging using WebSockets (Socket.io)
+👥 Multiple users can join chat rooms
+💬 Instant message delivery
+🔐 User authentication (if implemented)
+📱 Responsive UI for mobile and desktop
+🟢 Online/offline user status (optional)
+🏠 Room-based chatting system
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
